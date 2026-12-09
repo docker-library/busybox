@@ -17,7 +17,7 @@
 	"rootfs": {
 		"type": "layers",
 		"diff_ids": [
-			"sha256:5442b93c5cc258cb2b2ddcab46697212f0f2c934656150727d07e5dd14c00f45"
+			"sha256:07b95a61612088fb0889403b8e62acdd37c5d5169ec855bc4a3dff2a182219aa"
 		]
 	},
 	"architecture": "386",
