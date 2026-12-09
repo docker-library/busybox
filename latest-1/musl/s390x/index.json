@@ -4,7 +4,7 @@
 	"manifests": [
 		{
 			"mediaType": "application/vnd.oci.image.manifest.v1+json",
-			"digest": "sha256:cbb485a710ed0922a26a08f803f18e9bcfa7f6258bede58558a2f92cd6bf5437",
+			"digest": "sha256:25fe8f4e54b573551009b692c3841b98386685fbd626a612b3b3096b857eaa38",
 			"size": 608,
 			"platform": {
 				"architecture": "s390x",
