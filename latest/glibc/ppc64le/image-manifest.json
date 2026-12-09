@@ -3,14 +3,14 @@
 	"mediaType": "application/vnd.oci.image.manifest.v1+json",
 	"config": {
 		"mediaType": "application/vnd.oci.image.config.v1+json",
-		"digest": "sha256:8158829b015d1c5285d63d54d37e95998ef0af4177e3f416678decbcaff3170c",
+		"digest": "sha256:de920618d0cc19d87ff79b027d0473c6c8b15637afcf82ae9dc056b34624b76c",
 		"size": 461
 	},
 	"layers": [
 		{
 			"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
-			"digest": "sha256:957040dedfb9e8fde9f9be687aab96ab6a05f2163b648b261af563f3ebf09f68",
-			"size": 2543636
+			"digest": "sha256:cd11fca8ed3bda4f4651e8c720cc02b25bf9de81bc1f372905024740cad7d9cc",
+			"size": 2542927
 		}
 	],
 	"annotations": {

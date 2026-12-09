@@ -4,7 +4,7 @@
 	"manifests": [
 		{
 			"mediaType": "application/vnd.oci.image.manifest.v1+json",
-			"digest": "sha256:43b262ccc9bc6d7f28ec55d50e5def087fe73c3bd51ff386da1c85b95eed0d5c",
+			"digest": "sha256:3b458a983d227896a57e83ed66c8d0fcc62551349f59804a81cd6b344f3b4898",
 			"size": 610,
 			"platform": {
 				"architecture": "ppc64le",

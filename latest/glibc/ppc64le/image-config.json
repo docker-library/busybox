@@ -17,7 +17,7 @@
 	"rootfs": {
 		"type": "layers",
 		"diff_ids": [
-			"sha256:91e40c47baa3532ba7bc87cc101cf4917a336eae08e77e756d98693d46a15ae1"
+			"sha256:9ee9f2b107d926a401758c5aa610e095a6d7628c9953b580fd25cc5464958a02"
 		]
 	},
 	"architecture": "ppc64le",
