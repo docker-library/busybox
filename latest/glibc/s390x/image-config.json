@@ -17,7 +17,7 @@
 	"rootfs": {
 		"type": "layers",
 		"diff_ids": [
-			"sha256:1167765a2ee2b2ebfc86846a86693155be44262092bed0f6e5f342b2352ebc92"
+			"sha256:a73fb1a7738df6b5e05501fe0b42401f378be6463c0c8efd943bac865cd5d0d8"
 		]
 	},
 	"architecture": "s390x",

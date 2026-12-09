@@ -3,7 +3,7 @@
 	"mediaType": "application/vnd.oci.image.manifest.v1+json",
 	"config": {
 		"mediaType": "application/vnd.oci.image.config.v1+json",
-		"digest": "sha256:fa4a5564d43a6572871f412e4c89a5f101f7dacbdd33e12bfc95dddfd6ccdd9f",
+		"digest": "sha256:7566868a668d0206320c31e2e7a5bd456450dae3db21443c38226c5767fd95b2",
 		"size": 462
 	},
 	"layers": [
